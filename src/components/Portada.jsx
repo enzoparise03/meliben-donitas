@@ -1,4 +1,3 @@
-import foto from '../assets/portada.jpg'
 import { linkWhatsApp } from '../data/contacto'
 import './Portada.css'
 
@@ -6,8 +5,8 @@ function Portada() {
   return (
     <section className="portada">
       <div>
-        <h1>Todo lo dulce que te encanta</h1>
-        <p className="bajada">Donitas, tortas y tartas para todo evento</p>
+        <h1>Mini donitas y tortas personalizadas</h1>
+        <p className="bajada">Pastelería artesanal con envíos en Gregorio de Laferrere, La Matanza.</p>
 
         <div className="portada-botones">
           <a
@@ -25,7 +24,7 @@ function Portada() {
       </div>
 
       <div className="portada-foto">
-        <img src={foto} alt="Torta rosa decorada con mariposas doradas" />
+        <img src="/torta-personalizada.jpg" alt="Torta rosa decorada" />
         <span className="sello">♥ Hecho a mano</span>
       </div>
     </section>

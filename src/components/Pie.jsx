@@ -33,7 +33,7 @@ function Pie() {
             @meliben.donitas
           </a>
         </li>
-        <li>Gregorio de Laferrere, Buenos Aires</li>
+        <li>Envíos en Gregorio de Laferrere, La Matanza, Buenos Aires</li>
       </ul>
 
       <p className="pie-copy">© {anio} Meliben Donitas</p>
