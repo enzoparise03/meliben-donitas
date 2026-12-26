@@ -1,0 +1,41 @@
+.como-pedir {
+  padding: 4rem var(--margen);
+  text-align: center;
+}
+
+.pasos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  list-style: none;
+}
+
+.paso {
+  padding: 2rem 1.5rem;
+  border-radius: var(--radio);
+  background: white;
+  box-shadow: var(--sombra);
+}
+
+.paso h3 {
+  margin-bottom: 0.5rem;
+}
+
+.paso-numero {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: var(--frambuesa);
+  color: white;
+  font-weight: 800;
+}
+
+@media (max-width: 800px) {
+  .pasos {
+    grid-template-columns: 1fr;
+  }
+}

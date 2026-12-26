@@ -1,0 +1,50 @@
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem var(--margen) 1.5rem;
+  background: var(--chocolate);
+  color: var(--crema);
+}
+
+.pie-marca {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-family: var(--fuente-titulo);
+  font-size: 1.8rem;
+}
+
+.pie-marca img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.pie-contacto {
+  list-style: none;
+  line-height: 2;
+}
+
+.pie-contacto a {
+  color: var(--rosa);
+  font-weight: 800;
+}
+
+.pie-copy {
+  width: 100%;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgb(255 248 243 / 20%);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .pie {
+    flex-direction: column;
+    text-align: center;
+  }
+}

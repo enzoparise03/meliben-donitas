@@ -5,6 +5,8 @@ import Productos from './components/Productos'
 import Eventos from './components/Eventos'
 import Bombones from './components/Bombones'
 import Galeria from './components/Galeria'
+import ComoPedir from './components/ComoPedir'
+import Pie from './components/Pie'
 
 function App() {
   return (
@@ -17,7 +19,9 @@ function App() {
         <Eventos />
         <Bombones />
         <Galeria />
+        <ComoPedir />
       </main>
+      <Pie />
     </>
   )
 }
