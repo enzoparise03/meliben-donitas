@@ -1,6 +1,5 @@
 import Header from './components/Header'
 import Portada from './components/Portada'
-import Promo from './components/Promo'
 import Productos from './components/Productos'
 import Eventos from './components/Eventos'
 import Bombones from './components/Bombones'
@@ -14,7 +13,6 @@ function App() {
       <Header />
       <main id="inicio">
         <Portada />
-        <Promo />
         <Productos />
         <Eventos />
         <Bombones />
