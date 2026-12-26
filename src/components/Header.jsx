@@ -5,7 +5,6 @@ import './Header.css'
 
 const enlaces = [
     { texto: 'Productos', destino: '#productos' },
-    { texto: 'Promos', destino: '#promos' },
     { texto: 'Eventos', destino: '#eventos' },
     { texto: 'Galería', destino: '#galeria' },
     { texto: 'Cómo pedir', destino: '#como-pedir' },
