@@ -1,0 +1,22 @@
+.eventos {
+  padding: 4rem var(--margen);
+  background: var(--rosa-claro);
+}
+
+.eventos .tarjeta img {
+  aspect-ratio: 1;
+}
+
+.eventos h3 {
+  font-family: var(--fuente-titulo);
+  font-size: 1.8rem;
+}
+
+.lista-combo {
+  list-style: none;
+}
+
+.lista-combo li::before {
+  content: '♥ ';
+  color: var(--rosa);
+}

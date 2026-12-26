@@ -6,7 +6,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.75rem 5%;
+  padding: 0.75rem var(--margen);  /* antes: 0.75rem 5% */
   background: var(--crema);
   border-bottom: 1px solid var(--rosa-claro);
 }

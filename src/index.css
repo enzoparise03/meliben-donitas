@@ -12,6 +12,7 @@
 
   --radio: 1.25rem;
   --sombra: 0 10px 25px rgb(78 42 30 / 12%);
+  --margen: max(5%, calc((100% - 1120px) / 2));
 }
 
 /* Reset de estilos */
@@ -68,3 +69,10 @@ a{
 .boton:hover {
   transform: translateY(-2px);
 }
+
+.boton-borde {
+  background: transparent;
+  color: var(--frambuesa);
+  box-shadow: inset 0 0 0 2px var(--frambuesa);
+}
+

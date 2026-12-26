@@ -1,0 +1,60 @@
+.bombones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+  padding: 4rem var(--margen);
+}
+
+.bombones-foto {
+  justify-self: center;
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 4px solid white;
+  border-radius: 2rem;
+  box-shadow: var(--sombra);
+}
+
+.bombones h2 {
+  font-size: clamp(2.2rem, 5vw, 3rem);
+}
+
+.bombones h3 {
+  margin: 1.5rem 0 0.75rem;
+}
+
+.sabores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+  list-style: none;
+}
+
+.sabores li {
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--rosa);
+  border-radius: 999px;
+  background: var(--rosa-claro);
+  color: var(--frambuesa);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.bombones .precio {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 800px) {
+  .bombones {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .sabores {
+    justify-content: center;
+  }
+}

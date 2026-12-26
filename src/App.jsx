@@ -1,12 +1,22 @@
 import Header from './components/Header'
+import Portada from './components/Portada'
+import Promo from './components/Promo'
+import Productos from './components/Productos'
+import Eventos from './components/Eventos'
+import Bombones from './components/Bombones'
+import Galeria from './components/Galeria'
 
 function App() {
   return (
     <>
       <Header />
       <main id="inicio">
-        <h1>Todo lo dulce que te encanta</h1>
-        <p>Donitas, tortas y tartas para todo evento</p>
+        <Portada />
+        <Promo />
+        <Productos />
+        <Eventos />
+        <Bombones />
+        <Galeria />
       </main>
     </>
   )
