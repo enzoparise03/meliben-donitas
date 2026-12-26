@@ -1,0 +1,55 @@
+/* Variables de la marca */
+:root {
+  --rosa: #f48fb1;
+  --frambuesa: #c2185b;
+  --rosa-claro: #fce4ec;
+  --crema: #fff8f3;
+  --chocolate: #4e2a1e;
+  --dorado: #c9a24b;
+
+  --fuente-titulo: 'Dancing Script', cursive;
+  --fuente-texto: 'Nunito', sans-serif;
+
+  --radio: 1.25rem;
+  --sombra: 0 10px 25px rgb(78 42 30 / 12%);
+}
+
+/* Reset de estilos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos base */
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  background: var(--crema);
+  color: var(--chocolate);
+  font-family: var(--fuente-texto);
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  font-family: var(--fuente-titulo);
+  color: var(--frambuesa);
+  line-height: 1.6;
+}
+
+h3{
+  color: var(--frambuesa);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a{
+  color: inherit;
+  text-decoration: none;
+}
