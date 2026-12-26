@@ -35,3 +35,62 @@
 .menu a:hover {
   color: var(--frambuesa);
 }
+
+.hamburguesa {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: var(--rosa-claro);
+  color: var(--frambuesa);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+  .marca {
+    margin-right: auto;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: 1.25rem 5%;
+    background: var(--crema);
+    box-shadow: var(--sombra);
+  }
+
+  .menu.abierto {
+    display: flex;
+  }
+
+  .hamburguesa {
+    display: block;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    gap: 0.6rem;
+    padding: 0.75rem 4%;
+  }
+
+  .texto-largo {
+    display: none;
+  }
+
+  .marca {
+    font-size: 1.25rem;
+    white-space: nowrap;
+  }
+
+  .marca img {
+    width: 40px;
+    height: 40px;
+  }
+}
