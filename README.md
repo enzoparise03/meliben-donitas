@@ -1,16 +1,70 @@
-# React + Vite
+# Meliben Donitas 🍩
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page para **Meliben Donitas**, una pastelería artesanal de Gregorio de Laferrere, Buenos Aires. Muestra sus productos y permite hacer pedidos por WhatsApp.
 
-Currently, two official plugins are available:
+Es un proyecto real que desarrollé para aprender React mientras estudio Desarrollo de páginas web y aplicaciones.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🔗 Ver la página
 
-## React Compiler
+**[Abrir Meliben Donitas](https://meliben.donitas.workers.dev)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Qué tiene
 
-## Expanding the ESLint configuration
+- Menú que en el celular se convierte en menú hamburguesa
+- Portada y cartel de promociones de temporada
+- Productos, combos para eventos y bombones
+- Galería de fotos con visor para ampliarlas
+- Guía de cómo pedir y pie con los datos de contacto
+- Botones de WhatsApp con el mensaje ya escrito
+- Diseño adaptado a computadora y celular
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologías
+
+- [React](https://react.dev) y [Vite](https://vite.dev)
+- JavaScript (JSX)
+- CSS con variables, Flexbox y Grid
+- ESLint
+- Publicado en Cloudflare Workers
+
+## Cómo correrlo en tu computadora
+
+Se necesita [Node.js](https://nodejs.org) 22.12 o superior.
+
+```bash
+git clone https://github.com/TU-USUARIO/meliben-donitas.git
+cd meliben-donitas
+npm install
+npm run dev
+```
+
+| Comando | Qué hace |
+| --- | --- |
+| `npm run dev` | Levanta el servidor de desarrollo |
+| `npm run build` | Genera la versión final en `dist/` |
+| `npm run preview` | Muestra la versión final en local |
+| `npm run lint` | Revisa el código |
+
+## Estructura
+
+```
+src/
+├── assets/       Logo, fotos y galería
+├── components/   Las partes de la página
+├── data/         Textos, productos y contacto
+├── App.jsx       Arma la página
+└── index.css     Colores y estilos generales
+```
+
+## Cómo actualizar el contenido
+
+- **Productos, combos, bombones, promo y pasos:** archivos de `src/data/`
+- **WhatsApp:** `src/data/contacto.js` (y el número visible en `src/components/Pie.jsx`)
+- **Galería:** copiar las fotos en `src/assets/galeria/`
+
+Con cada `git push` a `main`, Cloudflare publica los cambios.
+
+## Autor
+
+Desarrollado por **Enzo Nicolás Parise**.
+
+Las fotos, el logo y la marca pertenecen a Meliben Donitas.
