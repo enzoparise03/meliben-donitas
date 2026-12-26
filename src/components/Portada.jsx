@@ -5,8 +5,8 @@ function Portada() {
   return (
     <section className="portada">
       <div>
-        <h1>Mini donitas y tortas personalizadas</h1>
-        <p className="bajada">Pastelería artesanal con envíos en Gregorio de Laferrere, La Matanza.</p>
+        <h1>Todo lo dulce que te encanta</h1>
+        <p className="bajada">Donitas, tortas y tartas para todo evento</p>
 
         <div className="portada-botones">
           <a
